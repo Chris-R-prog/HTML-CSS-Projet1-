@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Le développement Web pour tous - CSS</title>
+</head>
+<body>
+    <header class="header">
+        <div class="header__logo">
+            <img src="../assets/img/logo.svg" alt="logo site">
+        </div>
+        <nav>
+            <ul class="header__nav">
+                <li><a class="header__nav-link" href="../index.html">Accueil</a></li>
+                <li><a class="header__nav-link" href="./html.html">HTML</a></li>
+                <li><a class="header__nav-link active" href="#">CSS</a></li>
+                <li><a class="header__nav-link" href="./javaScript.html">javaScript & PHP</a></li>
+                <li><a class="header__nav-link contact-link" href="./contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button id="menu-btn" class="header__menu-burger">
+            <svg class="header__menu-icon" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" role="img" aria-label="Menu">
+                <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <path d="M3 6h18"/>
+                    <path d="M3 12h18"/>
+                    <path d="M3 18h18"/>
+                </g>
+            </svg>
+        </button>
+    </header>
+    <main>
+        <section class="presentation">
+            <div class="presentation__cover">
+            <h1 class="presentation__title">CSS expliqué simplement</h1>
+            </div>
+            <article>
+                <figure class="presentation__media twoimages">
+                    <img src="../assets/img/SyntaxeHTML-768x384.jpg" alt="Exemple de syntaxe html avec sélecteurs CSS">
+                    <img src="../assets/img/SyntaxeCSS.jpg" alt="Exemple de syntaxe css associée">
+                </figure>
+                <div  class="presentation__content">
+                    <h2 class="presentation__subtitle">En quelques mots...</h2>
+                    <p>Le <strong>CSS</strong> (Cascading Style Sheets, ou Feuilles de Style en Cascade) est le langage utilisé pour définir l'apparence et le style des pages web. Il fonctionne en complément du HTML. Il tire son nom du fait que les propriétés de style peuvent être héritées d'un élément "parent" à un élément "enfant". On relie la page css au html par la balise &lt;link rel="stylesheet" href="styles.css"&gt;.</p>
+                    <p><strong>Le css permet de :</strong></p>
+                    <ul class="presentation__list">
+                        <li>Personnaliser le style de la page : Modifier les couleurs, les polices de caractères, les marges, les bordures, etc.</li> 
+                        <li>Organiser la mise en page : Positionner les éléments (menus, colonnes, images) sur la page.</li> 
+                        <li>Rendre les sites "responsive" : Adapter l'affichage aux différents écrans (ordinateurs, tablettes, smartphones).</li>
+                    </ul>
+                </div>
+            </article>
+            <figure class="presentation__code">
+                <figcaption class="presentation__code-title">Exemple de CSS</figcaption>
+                    <pre class="presentation__code-content"><code>
+                        * {
+                        margin: 0;
+                        padding: 0;
+                        box-sizing: border-box;
+                        scroll-behavior: smooth;
+                        }
+
+                        body {
+                        font-family: "Funnel Sans", sans-serif;
+                        background: linear-gradient(125deg, 
+                        color-mix(in oklab, var(--color-surface-gradient1) 80%, transparent), 
+                        color-mix(in oklab, var(--color-surface-gradient2) 80%, transparent));
+                        }
+
+                        .header {
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        padding: 0.5rem 3rem;
+                        background-color: var(--color-surface);
+                        border-bottom: 1px solid var(--color-primary);
+                        }
+                    </code></pre>
+            </figure>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>&copy; RI7 — Christel  RECHE</p>
+    </footer>
+</body>
+</html>

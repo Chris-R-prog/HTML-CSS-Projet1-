@@ -1,0 +1,15 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Funnel Sans", sans-serif;
+    background: linear-gradient(
+    125deg, 
+    color-mix(in oklab, var(--color-surface-gradient1) 80%, transparent),
+    color-mix(in oklab, var(--color-surface-gradient2) 80%, transparent)
+    );   
+}

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Le développement Web pour tous — Accueil</title>
+</head>
+<body>
+    <header class="header">
+        <div class="header__logo">
+            <img src="./assets/img/logo.svg" alt="logo site">
+        </div>
+        <nav>
+            <ul class="header__nav">
+                <li><a class="header__nav-link active" href="#">Accueil</a></li>
+                <li><a class="header__nav-link" href="./pages/html.html">HTML</a></li>
+                <li><a class="header__nav-link" href="./pages/css.html">CSS</a></li>
+                <li><a class="header__nav-link" href="./pages/javaScript.html">javaScript & PHP</a></li>
+                <li><a class="header__nav-link contact-link" href="./pages/contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button id="menu-btn" class="header__menu-burger">
+            <svg class="header__menu-icon" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" role="img" aria-label="Menu">
+            <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                <path d="M3 6h18"/>
+                <path d="M3 12h18"/>
+                <path d="M3 18h18"/>
+            </g>
+            </svg>
+        </button>
+    </header>
+    <main>
+        <div class="cover">
+            <h1>Le développement Web expliqué à ma grand-mère</h1>
+        </div>
+        <section class="intro">
+            <h2 class="intro__title">Si on devait faire une comparaison, un site web se construit comme une maison : </h2>
+            <ul class="intro__list">
+                <li>Le <span><abbr title="HyperText Markup langage">HTML</abbr></span> représente la charpente, les murs et les pièces</li>
+                <li>Le <span><abbr title="Cascading Style Sheets">CSS</abbr></span> représente la décoration et les couleurs</li>
+                <li>Le <span>JavaScript</span> représente l'électricité et les lumières</li>
+                <li>Le <span> <abbr title="PHP Hypertext Preprocessor">PHP</abbr></span> va se comporter commme la cuisine et "nourrir" le site pour le rendre dynamique</li>
+            </ul>
+        </section>
+        <section class="features">
+            <h2 class="title-hidden">Les différents langages</h2>
+            <article class="features__card">
+                <svg class="features__card-badge" version="1.1" id="Calque_1" xmlns="http://www.w3.org/2000/svg" 
+	            viewBox="0 0 960 560" xml:space="preserve">
+                <path d="M270,35l38.172,432.906L479.453,525l172.375-57.094L690,35H270z M607.094,174.891H406.063l4.484,54.031h192.063 l-14.875,162.312l-107.078,29.531v0.328h-1.203L371.5,391.234l-6.563-82.906h52.172L420.938,350l58.516,15.859L538.188,350
+	            l6.563-68.031H362.203l-14-159.25h263.703L607.094,174.891L607.094,174.891z"/>
+                </svg>
+                <h3 class="features__card-title">HTML</h3>
+                <p class="features__card-content">Le HTML décrit la structure d'une page. Les balises permettent de donner une valeur sémantique à son contenu. Le html le rend plus clair, accessible et mieux référencé.</p>
+                <a class="features__card-link" href="./pages/html.html">En savoir plus...</a>
+            </article>
+
+            <article class="features__card">
+                <svg class="features__card-badge" version="1.1" id="Calque_2" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px"
+	            viewBox="0 0 960 560" enable-background="new 0 0 960 560" xml:space="preserve">
+                <path d="M646.578,35H235v411.578c0,20.781,8.313,40.688,22.969,55.453S292.641,525,313.422,525h333.156
+	c20.781,0,40.688-8.313,55.453-22.969S725,467.359,725,446.578V113.422c0-20.781-8.313-40.687-22.969-55.453S667.359,35,646.578,35
+	L646.578,35z M598.563,471.844c-8.422-9.297-12.797-22.641-13.125-40.031h34.234c0.219,15.422,5.578,23.078,16.187,23.078
+	c5.359,0,9.188-1.75,11.484-5.141c2.188-3.391,3.281-8.75,3.281-16.187c0-5.906-1.422-10.828-4.375-14.656
+	c-3.828-4.594-8.859-8.203-14.438-10.391l-12.687-6.016c-11.266-5.359-19.469-11.813-24.609-19.25
+	c-4.922-7.438-7.328-17.828-7.328-31.063c0-14.875,4.375-26.906,12.906-36.203c8.859-9.297,20.891-13.891,36.313-13.891
+	c14.875,0,26.359,4.594,34.453,13.672c8.203,9.188,12.578,22.203,12.906,39.266h-32.922c0.219-5.578-0.984-11.156-3.281-16.187
+	c-1.859-3.719-5.469-5.578-10.938-5.578c-9.625,0-14.438,5.688-14.438,17.172c0,5.797,1.203,10.281,3.5,13.781
+	c3.391,3.828,7.656,6.781,12.469,8.531l12.141,5.359c12.578,5.797,21.547,12.797,27.125,21.219
+	c5.578,8.422,8.313,19.688,8.313,33.906c0,16.953-4.375,29.969-13.453,39.047c-8.969,9.078-21.328,13.672-37.297,13.672
+	s-28-4.594-36.531-13.891L598.563,471.844z M488.094,471.844c-8.422-9.297-12.797-22.641-13.125-40.031h34.234
+	c0.219,15.422,5.578,23.078,16.188,23.078c5.359,0,9.188-1.75,11.375-5.141c2.188-3.391,3.281-8.75,3.281-16.187
+	c0-5.906-1.422-10.828-4.266-14.656c-3.828-4.594-8.859-8.203-14.438-10.391l-12.688-6.016
+	c-11.266-5.359-19.469-11.813-24.609-19.25c-4.922-7.438-7.328-17.828-7.328-31.063c0-14.875,4.375-26.906,12.906-36.203
+	c8.859-9.297,20.891-13.891,36.313-13.891c14.875,0,26.359,4.594,34.344,13.672c8.313,9.188,12.578,22.203,13.016,39.266h-32.922
+	c0.219-5.578-0.984-11.156-3.281-16.187c-1.859-3.719-5.469-5.578-10.938-5.578c-9.625,0-14.438,5.688-14.438,17.172
+	c0,5.797,1.203,10.281,3.5,13.781c3.391,3.828,7.656,6.781,12.469,8.531l12.141,5.359c12.578,5.797,21.547,12.797,27.125,21.219
+	c5.578,8.422,8.313,19.688,8.313,33.906c0,16.953-4.484,29.969-13.453,39.047c-8.969,9.078-21.328,13.672-37.297,13.672
+	c-15.969,0-28-4.594-36.531-13.891L488.094,471.844z M372.594,473.047c-9.188-8.422-13.672-21-13.672-37.734v-82.469
+	c0-16.625,4.813-29.203,14.438-37.844c9.734-8.531,22.641-12.906,38.5-12.906c15.422,0,27.563,4.375,36.531,13.125
+	c9.078,8.75,13.672,21.875,13.672,39.266v6.563h-36.203v-6.344c0-6.672-1.422-11.703-4.375-14.875
+	c-1.203-1.641-2.844-2.953-4.703-3.828c-1.859-0.875-3.828-1.313-5.906-1.203c-5.906,0-10.063,1.969-12.469,6.125
+	c-2.516,5.688-3.609,11.813-3.281,17.938V430.5c0,14.984,5.25,22.531,15.75,22.75c4.922,0,8.641-1.75,11.156-5.25
+	c2.734-4.484,4.047-9.625,3.828-14.875v-5.359h36.203v5.578c0,11.594-2.297,21.328-6.781,29.094
+	            c-4.375,7.547-10.828,13.672-18.703,17.5c-8.422,4.047-17.609,6.016-26.906,5.797c-15.531,0-27.891-4.266-36.969-12.688H372.594z"/>
+                </svg>
+                <h3 class="features__card-title">CSS</h3>
+                <p class="features__card-content">Le CSS définit les couleurs, l'espacement, la mise en page et certaines petites interractions sur les pages. Il fonctionne avec des sélecteurs qui permettent de cibler les éléments html, généralement des classes.</p>
+                <a class="features__card-link" href="./pages/css.html">En savoir plus...</a>
+            </article>
+
+            <article class="features__card">
+                <div class="features__card-logos">
+                    <svg class="features__card-badge" version="1.1" id="Calque_3" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 960 560" enable-background="new 0 0 960 560" xml:space="preserve">
+                    <path d="M235,35v490h490V35H235z M501.656,417.156c0,47.688-28,69.453-68.797,69.453c-36.859,0-58.188-19.031-69.125-42.109
+                    l37.516-22.641c7.219,12.797,13.781,23.625,29.641,23.625c15.094,0,24.719-5.906,24.719-28.984V259.984h46.047L501.656,417.156
+                    L501.656,417.156z M610.594,486.609c-42.766,0-70.438-20.344-83.891-47.031l37.516-21.656c9.844,16.078,22.75,28,45.391,28
+                    c19.031,0,31.281-9.516,31.281-22.75c0-15.75-12.469-21.328-33.578-30.625l-11.484-4.922c-33.25-14.109-55.234-31.938-55.234-69.453
+                    c0-34.563,26.359-60.813,67.375-60.813c29.313,0,50.313,10.172,65.406,36.859L637.5,317.188
+                    c-7.875-14.109-16.406-19.688-29.641-19.688c-13.453,0-21.984,8.531-21.984,19.688c0,13.781,8.531,19.359,28.328,28l11.484,4.922
+                    c39.156,16.734,61.141,33.906,61.141,72.406C686.828,463.859,654.234,486.609,610.594,486.609L610.594,486.609z"/>
+                    </svg>
+                    <svg class="features__card-badge" version="1.1" id="Calque_4" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px"
+                    viewBox="0 0 960 560" enable-background="new 0 0 960 560" xml:space="preserve">
+                    <path d="M480,114.297c187.469,0,331.625,78.969,331.625,165.703S667.359,445.703,480,445.703
+                    c-187.469,0-331.625-78.969-331.625-165.703S292.641,114.297,480,114.297z M480,95.922c-193.266,0-350,82.359-350,184.078
+                    s156.734,184.078,350,184.078S830,381.719,830,280S673.266,95.922,480,95.922z M368.656,265.234
+                    c-8.641,44.297-39.156,39.703-76.672,39.703l14.984-77.219C348.531,227.719,376.75,223.234,368.656,265.234L368.656,265.234z
+                    M236.531,383.141h40.141l9.516-49c44.953,0,72.844,3.281,98.656-20.891c28.547-26.25,35.984-72.953,15.641-96.359
+                    c-10.609-12.25-27.672-18.266-50.859-18.266h-77.328C272.297,198.625,236.531,383.141,236.531,383.141z M439.641,149.516h39.922
+                    l-9.516,49c34.453,0,66.391-2.516,81.813,11.703c16.188,14.875,8.422,33.906-9.078,123.703h-40.469
+                    c16.844-86.844,20.016-94.063,13.891-100.625c-5.906-6.344-19.359-5.031-51.844-5.031l-20.563,105.656h-39.922L439.641,149.516
+                    L439.641,149.516z M682.344,265.234c-8.75,44.953-40.141,39.703-76.672,39.703l14.984-77.219
+                    C662.438,227.719,690.438,223.234,682.344,265.234L682.344,265.234z M550.219,383.141h40.25l9.516-49
+                    c47.25,0,73.391,2.734,98.656-20.891c28.547-26.25,35.984-72.953,15.641-96.359c-10.609-12.25-27.672-18.266-50.859-18.266h-77.328
+                    L550.219,383.141z"/>
+                    </svg>
+                </div>
+                <h3 class="features__card-title">JavaScript & PHP</h3>
+                <p class="features__card-content">Le Javascript met en œuvre l'interactivité avec les utilisateurs du côté du navigateur. Elle repose principalement sur la programmation évènementielle (écoute d'évènements, créations d'éléments html et css etc.)</p>
+                <a class="features__card-link" href="./pages/javaScript.html">En savoir plus...</a>
+            </article>
+        </section>
+    
+    </main>
+    <footer class="footer">
+        <p>&copy; RI7 — Christel  RECHE</p>
+    </footer>
+</body>
+</html>

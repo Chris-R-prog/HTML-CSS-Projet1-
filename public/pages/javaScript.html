@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Le développement Web pour tous - JS & PHP</title>
+</head>
+<body>
+    <header class="header">
+        <div class="header__logo">
+            <img src="../assets/img/logo.svg" alt="logo site">
+        </div>
+        <nav>
+            <ul class="header__nav">
+                <li><a class="header__nav-link" href="../index.html">Accueil</a></li>
+                <li><a class="header__nav-link" href="./html.html">HTML</a></li>
+                <li><a class="header__nav-link" href="./css.html">CSS</a></li>
+                <li><a class="header__nav-link active" href="#">javaScript & php</a></li>
+                <li><a class="header__nav-link contact-link" href="./contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button id="menu-btn" class="header__menu-burger">
+            <svg class="header__menu-icon" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" role="img" aria-label="Menu">
+                <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <path d="M3 6h18"/>
+                    <path d="M3 12h18"/>
+                    <path d="M3 18h18"/>
+                </g>
+            </svg>
+        </button>
+    </header>
+    <main>
+        <section class="presentation">
+            <div class="presentation__cover">
+                <h1 class="presentation__title">javaScript & PHP expliqués simplement</h1>
+            </div>
+            <article>
+                <figure class="presentation__media twoimages">
+                    <img style="grid-area: img1" src="../assets/img/Js.jpg" alt="Schéma de fonctionnement JS">
+                    <figcaption style="grid-area: cap1" class="presentation__media-figcaption">Schéma de fonctionnement de JavaScript</figcaption>
+                    <img style="grid-area: img2" src="../assets/img/schema php.png" alt="Schéma de fonctionnement PHP">
+                    <figcaption style="grid-area: cap2" class="presentation__media-figcaption">Schéma de fonctionnement de PHP</figcaption>
+                </figure>
+                <div class="presentation__content">
+                    <h2 class="presentation__subtitle">En quelques mots...</h2>
+                    <p><strong>JavaScript (JS)</strong> : c'est le langage qui vit dans la page web. Il s'exécute dans le navigateur (Chrome, Firefox…). Il rend la page vivante : boutons qui fonctionnnent, menus qui s'ouvrent, formulaires vérifiés avant d'être envoyés, messages qui s'affiche sans recharger la page, etc.</p>
+                    <p><strong>PHP</strong> : c'est le langage qui vit sur le serveur (l'ordinateur distant qui héberge le site). Il prépare les pages et traite les données (ex. enregistrer un message de contact). Il "fabrique" du HTML que le navigateur recevra et interprètera.</p>
+                    <p><strong>Quand les utiliser ?</strong></p>
+                    <p>On dit souvent : JavaScript = interactivité côté utilisateur & PHP = logique et données côté serveur.</p>
+                    <p>Bien que ce ne soit pas sa vocation à l'origine, JS peut aussi être utilisé du côté du serveur comme le fait PHP. On peut donc créer un site web complet uniquement avec Javascript</p>
+                    <ul class="presentation__list">
+                        <li>JS sert par exemple à : ouvrir/fermer un menu, changer une classe css en réaction à un changement du <abbr title="Document Object Model">DOM</abbr>(la reptésentation du document sous forme d'arbre logique), compter les caractères d'un champ, valider un formulaire côté visiteur, récupérer des informations sans recharger la page etc.</li> 
+                        <li>PHP permet : le traitement de formulaires, la connexion et l'exécution de requêtes simples vers une base de données, l'envoi ou l'upload de fichiers, etc.</li> 
+
+                    </ul>
+                </div>
+            </article>
+            <figure class="presentation__code">
+                <figcaption class="presentation__code-title">Exemple de Javascript</figcaption>
+                    <pre class="presentation__code-content"><code>
+                        &ltscript&gt
+                        const form = document.getElementById('contact');
+                        const info = document.getElementById('info');
+
+                        form.addEventListener('submit', (e) => {
+                            const prenom = form.prenom.value.trim();
+                            if (prenom.length &lt 2) {
+                            e.preventDefault();
+                            info.textContent = 'Le prénom doit faire au moins 2 lettres 🙂';
+                            }
+                        });
+                        &lt/script&gt
+                    </code></pre>
+                </figcaption>
+            </figure>
+            <figure class="presentation__code">
+                <figcaption class="presentation__code-title">Exemple de PHP</figcaption>
+                    <pre class="presentation__code-content"><code>
+                        &lt!-- traitement.php --&gt
+                        &lt?php
+                        // Sécurité minimale : on revérifie côté serveur
+                        $prenom = isset($_POST['prenom']) ? trim($_POST['prenom']) : '';
+
+                        if (strlen($prenom) &lt 2) {
+                        // On renvoie un message propre
+                        $message = "Prénom trop court.";
+                        } else {
+                        // Exemple : on “sauve” (ici on simule)
+                        // file_put_contents('messages.txt', $prenom.PHP_EOL, FILE_APPEND);
+                        $message = "Merci $prenom, nous avons bien reçu votre message !";
+                        }
+                        ?&gt
+                    </code></pre>
+                </figcaption>
+            </figure>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>&copy; RI7 — Christel  RECHE</p>
+    </footer>
+</body>
+</html>

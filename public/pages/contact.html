@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Le développement Web pour tous - Contact</title>
+</head>
+<body>
+    <header class="header">
+        <div class="header__logo">
+            <img src="../assets/img/logo.svg" alt="logo site">
+        </div>
+        <nav>
+            <ul class="header__nav">
+                <li><a class="header__nav-link" href="../index.html">Accueil</a></li>
+                <li><a class="header__nav-link" href="./html.html">HTML</a></li>
+                <li><a class="header__nav-link" href="./css.html">CSS</a></li>
+                <li><a class="header__nav-link" href="./javaScript.html">javaScript & PHP</a></li>
+                <li><a class="header__nav-link contact-link active" href="#">Contact</a></li>
+            </ul>
+        </nav>
+        <button id="menu-btn" class="header__menu-burger">
+            <svg class="header__menu-icon" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" role="img" aria-label="Menu">
+                <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <path d="M3 6h18"/>
+                    <path d="M3 12h18"/>
+                    <path d="M3 18h18"/>
+                </g>
+            </svg>
+        </button>
+    </header>
+    <main>
+        <section class="contact">
+            <div class="contact__form">
+                <h1 class="contact__title">Contact</h1>
+                <form action="POST">
+                    <fieldset class="contact__main-fieldset">
+                        <legend class="contact__section">Coordonnées</legend>
+                        <fieldset>
+                            <legend class="contact__field-box">Civilité</legend>        
+                            <input name="title" id="mr" type="radio" value="mr">
+                            <label for="mr">Monsieur</label>
+                            
+                            <input name="title" id="ms" type="radio" value="ms">
+                            <label for="ms">Madame</label>
+
+                            <input name="title" id="mx" type="radio" value="mx">
+                            <label for="mx">Ne souhaite pas l'indiquer</label>
+                        </fieldset>
+                        <div class="contact__field">
+                            <label for="lastName" class="contact__field">Nom</label>
+                            <input type="text" id="lastName" placeholder="Votre nom" maxlength="80" required>
+                        </div>
+                        <div class="contact__field">
+                            <label for="firstName" class="contact__field">Prénom</label>
+                            <input id="firstName" type="text" placeholder="Votre prénom" maxlength="80" required>
+                        </div>
+                        <div class="contact__field-oneline">
+                            <label class="contact__field" for="documentation">Je désire recevoir une documentation</label>
+                            <input id="documentation" type="checkbox">
+                        </div>
+                        <div class="contact__field-oneline">
+                            <label for="computerlanguage" class="contact__section-sub">Sur quel langage de programmation ?</label>
+                            <select id="computerlanguage" name="computerlanguage">
+                                <option value="">Sélectionnez un langage</option>
+                                <option value="HTML">HTML</option>
+                                <option value="CSS">CSS</option>
+                                <option value="JS & PHP">JS & PHP</option>
+                            </select>
+                        </div>
+                    </fieldset>
+                    <fieldset class="contact__main-fieldset">
+                        <legend class="contact__section">Mieux vous connaître</legend>
+                            <fieldset>
+                                <legend class="contact__section-sub">Pourquoi ce sujet vous intérèsse-t-il ?</legend>
+                                <div class="contact__checkbox">
+                                    <input name="interest" id="grand-children" type="checkbox" value="grand-children">
+                                    <label class="contact__field" for="grand-children">Petits-enfants</label>
+
+                                    <input name="interest"  id="association" type="checkbox" value="association">
+                                    <label class="contact__field" for="association">Association</label>
+
+                                    <input name="interest"  id="entrepreneurship" type="checkbox" value="entrepreneurship">
+                                    <label class="contact__field" for="entrepreneurship">Entreprenariat</label>
+
+                                    <input name="interest"  id="other" type="checkbox" value="other">
+                                    <label class="contact__field" for="other">Autre</label>
+                                </div>
+                            </fieldset>
+                        <label class="contact__field">Commentaire :</label>
+                        <p class="contact__section-sub">Si vous voulez nous en dire plus...</p>
+                        <textarea name="comment" id="comment" maxlength="200" placeholder="maximum 200 caractères" rows="3" cols="80"></textarea>
+                    </fieldset>
+                    <div>
+                        <button class="contact__btn primary" type="submit">Enregister les données</button>
+                        <button class="contact__btn" type="reset">Effacer les données</button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>&copy; RI7 — Christel  RECHE</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Funnel+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Le développement Web pour tous - HTML</title>
+</head>
+<body>
+    <header class="header">
+        <div class="header__logo">
+            <img src="../assets/img/logo.svg" alt="logo site">
+        </div>
+        <nav>
+            <ul class="header__nav">
+                <li><a class="header__nav-link" href="../index.html">Accueil</a></li>
+                <li><a class="header__nav-link active" href="#">HTML</a></li>
+                <li><a class="header__nav-link" href="./css.html">CSS</a></li>
+                <li><a class="header__nav-link" href="./javaScript.html">javaScript & PHP</a></li>
+                <li><a class="header__nav-link contact-link" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button id="menu-btn" class="header__menu-burger">
+            <svg class="header__menu-icon" xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" role="img" aria-label="Menu">
+                <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+                    <path d="M3 6h18"/>
+                    <path d="M3 12h18"/>
+                    <path d="M3 18h18"/>
+                </g>
+            </svg>
+        </button>
+    </header>
+    <main>
+        <section class="presentation">
+            <div class="presentation__cover">
+                <h1 class="presentation__title">HTML expliqué simplement</h1>
+            </div>
+            <article>
+                <figure class="presentation__media">
+                    <img src="../assets/img/schéma_html.jpg" alt="Structure d'une page HTML">
+                    <figcaption class="presentation__media-figcaption">Structure d'une page HTML</figcaption>
+                </figure>
+                <div class="presentation__content">
+                    <h2 class="presentation__subtitle">En quelques mots...</h2>
+                    <p ><strong>HTML</strong> est le langage qui décrit la structure d'une page. On utilise des balises pour y parvenir (par exemple &lt;h1&gt;, &lt;p&gt;, &lt;img&gt;) afin d'indiquer que le contenu qu'elles délimitent est un titre, un paragraphe ou une image. Les balises comme &lt;header&gt;, &lt;main&gt;, &lt;section&gt;, &lt;article&gt; aident les humains, les moteurs de recherche et les lecteurs d'écran à "comprendre" la structure de la page.</p>
+                    <p><strong>À retenir :</strong></p>
+                    <ul class="presentation__list">
+                        <li>Une page commence toujours par &lt;!doctype html&gt;, puis les zones &lt;head&gt; et &lt;body&gt; viennent ensuite &lt;header&gt; &lt;main&gt; et enfin &lt;footer&gt;.</li> 
+                        <li>Les balises servent à donner une valeur sémantique au contenu ou à le structurer.</li> 
+                        <li>Le html se caractérise par une imbrication des balises, ce qui permet de donner sa structure au texte.</li>
+                    </ul>
+                </div>
+            </article>
+            <figure class="presentation__code">
+                <figcaption class="presentation__code-title">Exemple de HTML</figcaption>
+                <pre class="presentation__code-content"><code>
+                    &lt;!doctype html&gt;
+                    &lt;html lang="fr"&gt;
+                    &lt;head&gt;
+                        &lt;meta charset="utf-8"&gt;
+                        &lt;title&gt;Ma première page&lt;/title&gt;
+                    &lt;/head&gt;
+                    &lt;body&gt;
+                        &lt;header&gt;&lt;h1&gt;Bonjour le monde&lt;/h1&gt;&lt;/header&gt;
+                        &lt;main&gt;
+                        &lt;p&gt;Ceci est un paragraphe.&lt;/p&gt;
+                        &lt;img src="chat.jpg" alt="Un chat tigré qui dort."&gt;
+                        &lt;/main&gt;
+                    &lt;/body&gt;
+                    &lt;/html&gt;
+                </code></pre>
+            </figure>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>&copy; RI7 — Christel  RECHE</p>
+    </footer>
+</body>
+</html>
